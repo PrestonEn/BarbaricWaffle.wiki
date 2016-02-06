@@ -16,6 +16,6 @@ If there are any problems though, we recommend switching to PHPStorm.
 * The software should launch!
 
 # Usage Instructions
-* Click open
+* Click open upon launching the software.
 * You will be displayed a typical file explorer. Now you will need to choose the location of your "Code" folder we made during the laravel installation.
 * This will open the "Code" folder as an entire project that you can work with.
