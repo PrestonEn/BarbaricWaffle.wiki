@@ -20,6 +20,8 @@ The following are some definitions that will help you speak the 'Git' language:
 
 # Merge Conflicts
 
+# Github Information
+
 # Source Tree
 This will be the software that the project will be supporting.
 There do indeed exist options for Linux based distributions - if you need them: send Tyler an email.
