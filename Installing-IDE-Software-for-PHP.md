@@ -14,3 +14,8 @@ If there are any problems though, we recommend switching to PHPStorm.
 * Upon completing the installation, run the application.
 * When PHPStorm first runs, it will ask for license or account information. Select account, and sign in with the account information you built when using your Brock email.
 * The software should launch!
+
+# Usage Instructions
+* Click open
+* You will be displayed a typical file explorer. Now you will need to choose the location of your "Code" folder we made during the laravel installation.
+* This will open the "Code" folder as an entire project that you can work with.
