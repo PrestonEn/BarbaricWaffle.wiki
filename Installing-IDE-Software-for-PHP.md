@@ -7,6 +7,5 @@ Since some of us on the team are either experienced developers in general, or ex
 If there are any problems though, we recommend switching to PHPStorm.
 
 # Instructions
-1 Go to
-2 e4fwefwef
+* Follow [this](https://www.jetbrains.com/student/) link and register as a student with your Brock email address.
 
