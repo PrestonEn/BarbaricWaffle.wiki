@@ -17,3 +17,11 @@ The following are some definitions that will help you speak the 'Git' language:
 * **Reverts** - Allows you to go back in time to previous commits. Also will allow us to fix broken things hopefully.
 * **Merge Conflicts** - Please refer to the merge conflict section.
 * **Git Work Flow** - Practice for how to manage a particular repository. For ours, please refer to our guide.
+
+# Merge Conflicts
+
+# Source Tree
+This will be the software that the project will be supporting.
+There do indeed exist options for Linux based distributions - if you need them: send Tyler an email.
+
+Source Tree will allow you to visualize the tree that is the project as well as easily control what files are to be committed. Another good feature is that the program will remind you to enter commit messages. Lots more exists, but lucky for us it is very easy to use, and through good interface design does not require any explanation.
