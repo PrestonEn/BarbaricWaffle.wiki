@@ -21,7 +21,7 @@ The following are some definitions that will help you speak the 'Git' language:
 # Merge Conflicts
 
 # GitHub Information
-GitHub is just a remote host for repositories. The nice thing is that it gives us a lot of online neat features.
+GitHub is just a remote host for repositories. The nice thing is that it gives us a lot of online neat features. These will mostly be managed through Tyler - if you would like more information, shoot me an email.
 
 # Source Tree
 This will be the software that the project will be supporting.
