@@ -22,11 +22,11 @@ The following are some definitions that will help you speak the 'Git' language:
 Oh no! When I try to merge my two branches it says there’s a merge conflict! What do I do?! Where do I go?! Who do I blame?! First of all, there’s not necessarily anyone to blame. As for what to do and where to go, that depends!
 Let’s say you’re working on your branch and finally finish everything you set out to do. You tested everything, it works, it’s beautiful and you open a pull request into master. Depending on if there are conflicts or not you will able to merge right away, but we care about what to do if there is a conflict. First of all, a conflict only occurs if there exists changes which are unambiguous. This means it isn’t just an addition of some code or the like. Inside of your file where the conflict is found the following will be placed:
 
-> <<<<<<< HEAD
-> My work
-> =======
-> Other branch work stuff
-> >>>>>>> walrusBranch
+    <<<<<<< HEAD
+        My work
+    =======
+        Other branch work stuff
+    >>>>>>> walrusBranch
 
 This is Git’s way of directly showing you where the conflicts are. From here there are generally four things you can do depending on your Git client.
 
