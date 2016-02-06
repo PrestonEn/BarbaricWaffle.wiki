@@ -19,6 +19,21 @@ The following are some definitions that will help you speak the 'Git' language:
 * **Git Work Flow** - Practice for how to manage a particular repository. For ours, please refer to our guide.
 
 # Merge Conflicts
+Oh no! When I try to merge my two branches it says there’s a merge conflict! What do I do?! Where do I go?! Who do I blame?! First of all, there’s not necessarily anyone to blame. As for what to do and where to go, that depends!
+Let’s say you’re working on your branch and finally finish everything you set out to do. You tested everything, it works, it’s beautiful and you open a pull request into master. Depending on if there are conflicts or not you will able to merge right away, but we care about what to do if there is a conflict. First of all, a conflict only occurs if there exists changes which are unambiguous. This means it isn’t just an addition of some code or the like. Inside of your file where the conflict is found the following will be placed:
+
+<<<<<<< HEAD
+My work
+=======
+Other branch work stuff
+>>>>>>> walrusBranch
+
+This is Git’s way of directly showing you where the conflicts are. From here there are generally four things you can do depending on your Git client.
+1. Resolve using “mine”.
+2. Resolve using “theirs”.
+3. Manually edit and piece together the code via working with the above Git plaintext stuff.
+4. Use an external Git resolution client.
+The first two options are fairly self-explanatory. These are just signals to Git to just take either your branch or the others “conflict section”. Manually editing would be achieved through opening up the file where the conflict exists in something like Notepad++ and editing from there. This is where you can take the conflict section from both branches and piece together what you need to make it work. Lastly, any Git conflict resolution tool can make this all easy, but that’s up to you to explore.
 
 # GitHub Information
 GitHub is just a remote host for repositories. The nice thing is that it gives us a lot of online neat features. These will mostly be managed through Tyler - if you would like more information, shoot me an email.
