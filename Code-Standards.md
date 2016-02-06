@@ -1,1 +1,1 @@
-Test
+Here is the active link to the standards document available off of my sandcastle drive.
