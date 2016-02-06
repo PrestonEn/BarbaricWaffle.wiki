@@ -6,10 +6,10 @@ GitHub is a service in which we can use Git to push to remote hosts.
 ## Git Information
 
 The following are some definitions that will help you speak the 'Git' language:
-* Repository - A repository is essentially a codebase surrounding a project or group of projects.
-* Branch - Consider a tree. As it grows, branches stem from the base of the tree and develop independently. A branch in a Git repository is very similar to this. It is like duplicating the current state of a project to work on a certain feature, without interfering with other people’s progress on a different part of the project.
-* Merge - Consider a tree again, only this time it’s branches are deformed and warp back into the base of the tree itself. This is a merge. Once you have completed work on a feature in a branch of the repository, it can be merged into the main code base, referred to as the master branch.
-* Commit - A commit is like a snapshot of your project at one point in time. It is (in a literal sense) committing to the work you’ve done. After you’ve done some coding, it is a way to save all of your changes locally to the repository.
-* Push - If your repository has remote references (that is, a repository that is not just local, like something on GitHub) once you have committed your changes, they have been saved but will not be seen in the remote repository until they have been pushed there.
-* Pull - Similar to a push, but in the opposite direction. If someone has made changes to the repository and you want them to appear on your local version, you will need to pull them from the remote version.
-* Git Ignore - File which specifies which things to NOT upload to the repository. Useful for us, because we can ignore large files that we never change and exist in the repository.
+* **Repository** - A repository is essentially a codebase surrounding a project or group of projects.
+* **Branch** - Consider a tree. As it grows, branches stem from the base of the tree and develop independently. A branch in a Git repository is very similar to this. It is like duplicating the current state of a project to work on a certain feature, without interfering with other people’s progress on a different part of the project.
+* **Merge** - Consider a tree again, only this time it’s branches are deformed and warp back into the base of the tree itself. This is a merge. Once you have completed work on a feature in a branch of the repository, it can be merged into the main code base, referred to as the master branch.
+* **Commit** - A commit is like a snapshot of your project at one point in time. It is (in a literal sense) committing to the work you’ve done. After you’ve done some coding, it is a way to save all of your changes locally to the repository.
+* **Push** - If your repository has remote references (that is, a repository that is not just local, like something on GitHub) once you have committed your changes, they have been saved but will not be seen in the remote repository until they have been pushed there.
+* **Pull** - Similar to a push, but in the opposite direction. If someone has made changes to the repository and you want them to appear on your local version, you will need to pull them from the remote version.
+* **Git Ignore** - File which specifies which things to NOT upload to the repository. Useful for us, because we can ignore large files that we never change and exist in the repository.
