@@ -1,1 +1,1 @@
-test
+Build guide from the laravel documentations.
