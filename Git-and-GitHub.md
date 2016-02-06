@@ -37,6 +37,8 @@ This is Git’s way of directly showing you where the conflicts are. From here t
 
 The first two options are fairly self-explanatory. These are just signals to Git to just take either your branch or the others “conflict section”. Manually editing would be achieved through opening up the file where the conflict exists in something like Notepad++ and editing from there. This is where you can take the conflict section from both branches and piece together what you need to make it work. Lastly, any Git conflict resolution tool can make this all easy, but that’s up to you to explore.
 
+In terms of the project - Tyler will always take care of the merge conflicts.
+
 # GitHub Information
 GitHub is just a remote host for repositories. The nice thing is that it gives us a lot of online neat features. These will mostly be managed through Tyler - if you would like more information, shoot me an email.
 
