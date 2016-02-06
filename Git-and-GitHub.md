@@ -29,10 +29,10 @@ Other branch work stuff
 >>>>>>> walrusBranch
 
 This is Git’s way of directly showing you where the conflicts are. From here there are generally four things you can do depending on your Git client.
-1. Resolve using “mine”.
-2. Resolve using “theirs”.
-3. Manually edit and piece together the code via working with the above Git plaintext stuff.
-4. Use an external Git resolution client.
+1 Resolve using “mine”.
+2 Resolve using “theirs”.
+3 Manually edit and piece together the code via working with the above Git plaintext stuff.
+4 Use an external Git resolution client.
 The first two options are fairly self-explanatory. These are just signals to Git to just take either your branch or the others “conflict section”. Manually editing would be achieved through opening up the file where the conflict exists in something like Notepad++ and editing from there. This is where you can take the conflict section from both branches and piece together what you need to make it work. Lastly, any Git conflict resolution tool can make this all easy, but that’s up to you to explore.
 
 # GitHub Information
