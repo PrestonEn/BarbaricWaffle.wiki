@@ -1,1 +1,1 @@
-Here is the active link to the standards document available off of my sandcastle drive.
+Here is the active [link](http://www.cosc.brocku.ca/~tk11br/StandardsFinal.pdf) to the standards document available off of my sandcastle drive.
