@@ -18,10 +18,15 @@ To sign into the account from gmail:
 your .env file MAIL variables should be modified as follows:
 
 MAIL_DRIVER=smtp
+
 MAIL_HOST=smtp.gmail.com
+
 MAIL_PORT=587
+
 MAIL_USERNAME=homestead.proto@gmail.com
+
 MAIL_PASSWORD=xzdmobpusrclcqit
+
 MAIL_ENCRYPTION=tls
 
 
