@@ -25,7 +25,7 @@ MAIL_PORT=587
 
 MAIL_USERNAME=homestead.proto@gmail.com
 
-MAIL_PASSWORD=xzdmobpusrclcqit <<google app password>>
+MAIL_PASSWORD=xzdmobpusrclcqit 
 
 MAIL_ENCRYPTION=tls
 
